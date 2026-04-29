@@ -1,5 +1,14 @@
 *This project has been created as part of the 42 curriculum by sukang.*
 
+# To Visitors
+
+While I cannot guarantee that every edge case is handled perfectly or that the implementation is flawless, I have implemented **extended output** to easily monitor the various states of each coder and USB dongle. The decision was made because the standard output required by the project subject often falls short of providing enough data for deep analysis.
+Since the 42 curriculum is built on a peer-to-peer evaluation system, I believe it is essential to provide evaluators with clear and detailed information to facilitate a thorough review.
+
+For more details on the implementation, please refer to the [Technical Choices](#technical-choices) section.
+
+***The following is the original README.md from the version of the project that was submitted.***
+
 # Description
 
 This project is reinterpretation of the **classic Dining Philosophers problem**, a wellknown illustrations of deadlock in operating systems. It is a modified version of the exiting **Philosopher** project.
